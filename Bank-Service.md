@@ -25,6 +25,9 @@ Acceptance criteria:
 Acceptance criteria:
 - All transactions should be stored in some database.
 
+## Version 0.3.2
+Get time from TimeProvider (new interface) and add this value to saved record.
+
 ## Version 0.4
 Acceptance criteria:
 1. Should be possible to transfer money:
